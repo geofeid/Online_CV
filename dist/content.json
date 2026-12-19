@@ -5,7 +5,7 @@
     "IMG_URL": "geofeid.jpg",
     "IMG_ALT": "Georgios Feidakis Profile Image",
     "NAME": "Georgios Feidakis",
-    "TITLE": "Senior Software Engineer",
+    "TITLE": "Senior Full Stack Engineer",
     "COMPANY": "1DataGroup Technologies",
     "CONTACT_TITLE": "Contact Info",
     "PHONE": "+306987106768",
@@ -20,7 +20,7 @@
     "CV_FILENAME": "Georgios Feidakis CV.pdf",
     "CV_DOWNLOAD_NAME": "Georgios_Feidakis_CV.pdf",
     "CV_LABEL": "Download CV",
-    "LOCATION": "Alimos Attica 17456",
+    "LOCATION": "Alimos, Attica 17456, Greece",
     "TECH_SKILLS_TITLE": "Technical Skills",
     "SKILL1": "Angular 2+ / JS",
     "SKILL2": "Js / Ts",
@@ -32,7 +32,7 @@
     "SKILL7": "Rest API",
     "SKILL8": "Azure Dev Ops",
     "SKILL9": "Docker / Jenkins",
-    "SKILL10": "C# / SQL",
+    "SKILL10": "C# / .NET / SQL",
     "SKILL11": "Prompt Engineering",
     "SKILL12": "AI Agents / RAG",
     "SOFT_SKILLS_TITLE": "Soft Skills",
@@ -61,35 +61,40 @@
     "HOBBY6": "Helping Others",
     "HOBBY6_ICON": "fa-handshake",
     "ABOUT_TITLE": "About Me",
-    "ABOUT_PARAGRAPH": " I’m a passionate Software Engineer with strong expertise in Angular, TypeScript, React / Next JS and modern front-end technologies like Tailwind, Prime NG, Material, Bootstrap, and responsive design. I have hands-on experience building scalable web applications, integrating RESTful APIs, and contributing to full-stack projects with C#, Node.js, and SQL. In addition to development, I’ve worked on DevOps pipelines using Azure Dev ops, Jenkins and Docker, helping streamline deployments and improve delivery efficiency. I’m driven by clean code, continuous learning, and being part of collaborative teams that build purposeful tech.",
+    "ABOUT_PARAGRAPH": " I’m a passionate Software Engineer with strong expertise in Angular, TypeScript, RxJS, React / Next JS and modern front-end technologies like Tailwind, Prime NG, Material, Bootstrap, and responsive design from Figma. I have hands-on experience building scalable web applications, including one codebase for several brands, integrating RESTful APIs, and contributing to full-stack projects with C#, Node.js, and SQL. In addition to development, I’ve worked on DevOps pipelines using Azure Dev ops, Jenkins and Docker, helping streamline deployments and improve delivery efficiency. I’m driven by clean code, continuous learning, and being part of collaborative Agile / Scrum teams that build purposeful tech.",
     "EXP_SECTION_TITLE": "Experience",
     "EXP1_COMPANY": "Cognity A.E",
     "EXP1_COMPANY_SHORT": "Cognity",
     "EXP1_ROLE": "Angular Developer / Team Leader",
     "EXP1_ROLE_SHORT": "Angular Team Leader",
     "EXP1_DATES": "Feb 2022 - Apr 2023",
-    "EXP1_DESC1": "Refactored a legacy ASPX-based banking system into a modern Angular UI, improving maintainability, usability, and frontend architecture.",
-    "EXP1_DESC2": "Led development and maintenance of an Angular-based insurance sales platform, supporting secure operations, deployments, and stable production delivery.",
+    "EXP1_DESC1": "As frontend lead developer, refactored a legacy ASPX-based banking system into a modern Angular UI, advising the .NET backend team and contributing to its code, and improving maintainability, usability, and frontend architecture.",
+    "EXP1_DESC2": "As team leader, led development and maintenance of an Angular-based insurance sales platform, supporting secure operations, deployments, and stable production delivery, extending a config-driven stepper of reusable components and dynamic reactive forms.",
     "EXP1_DESC3": "Collaborated with stakeholders and backend teams to capture requirements, align implementation details, and ensure seamless system integration.",
-    "EXP1_DESC4": "Conducted code reviews, enforced frontend best practices, maintained code quality, and mentored junior developers within the team.",
+    "EXP1_DESC4": "Conducted code reviews, including external partners' code, enforced frontend best practices, maintained code quality, and mentored junior developers within the team.",
+    "EXP1_DESC5": "Covered three Angular apps and their purchase flows on the insurance platform, working directly with the insurer's APIs, with RxJS, NgRx Store / ComponentStore and unit tests on both the insurance and banking projects.",
     "EXP2_COMPANY": "Singular Logic S.A",
     "EXP2_COMPANY_SHORT": "Singular Logic",
     "EXP2_ROLE": "Angular Developer / DevOps Engineer",
     "EXP2_ROLE_SHORT": "Angular / DevOps",
     "EXP2_DATES": "Apr 2023 - Oct 2025",
-    "EXP2_DESC1": "Developed scalable Angular applications across travel authorization, ticketing, eCommerce, government, ERP, and fuel management platforms, addressing diverse business and user needs.",
-    "EXP2_DESC2": "Built reusable, templated frontend solutions using custom Angular components and integrated APIs to support dynamic data, user interactions, and platform-specific workflows.",
-    "EXP2_DESC3": "Led the refactoring and upgrade of the EuroElections 2024 voting system from Angular 7 to 18 using Angular Signals, improving performance and maintainability.",
-    "EXP2_DESC4": "Refactored ERP and fuel station systems using NgRx, responsive design, Jenkins, Docker, and CI/CD practices.",
+    "EXP2_DESC1": "Developed scalable Angular applications across travel authorization, ticketing, eCommerce, government, ERP, and fuel management platforms, addressing diverse business and user needs, with RxJS and NgRx Store, ComponentStore or SignalStore state management.",
+    "EXP2_DESC2": "Built reusable, templated frontend solutions using custom Angular components and integrated APIs to support dynamic data, user interactions, and platform-specific workflows. Built and maintained Jenkins / Docker CI/CD pipelines, images, deployments, releases.",
+    "EXP2_DESC3": "Led the refactoring and upgrade of the live EuroElections 2024 voting system from Angular 7 to 18 using Angular Signals, improving performance and maintainability.",
+    "EXP2_DESC4": "Developed the ERP design system and theme, and refactored the Nx-based fuel station systems using NgRx, responsive design, Jenkins, Docker, and CI/CD practices.",
+    "EXP2_DESC5": "Refactored a two-brand fuel loyalty programme from ASP.NET Web Forms to Angular behind a BFF, made it responsive and added the NgRx state management it lacked, with E2E tests, advising the .NET backend team and contributing to its code.",
+    "EXP2_DESC6": "Built a templated eCommerce frontend in Nx with server-side rendering (SSR) and a government travel authorization platform from scratch, plus ticketing components.",
     "EXP3_COMPANY": "1DataGroup Technologies",
     "EXP3_COMPANY_SHORT": "1DataGroup",
-    "EXP3_ROLE": "Angular Developer / Full Stack",
-    "EXP3_ROLE_SHORT": "Angular / Full Stack",
-    "EXP3_DATES": "Oct 2025 - Now",
-    "EXP3_DESC1": "Contributed to the redesign and modernization of a large-scale eBanking platform, migrating legacy AngularJS functionality to the latest Angular ecosystem.",
+    "EXP3_ROLE": "Full Stack Developer / Line Manager",
+    "EXP3_ROLE_SHORT": "Full Stack / Line Manager",
+    "EXP3_DATES": "Oct 2025 - Present",
+    "EXP3_DESC1": "Contributed to the redesign and modernization of a large-scale eBanking platform, migrating legacy AngularJS functionality to the latest Angular ecosystem, with SignalStore state management.",
     "EXP3_DESC2": "Implemented complex banking workflows across payments, transfers, approvals, and multi-step transactional journeys, ensuring accuracy, usability, and reliable business logic.",
     "EXP3_DESC3": "Translated Figma designs into responsive, production-ready Angular interfaces, supporting rebranding, design consistency, and seamless user experience across devices.",
-    "EXP3_DESC4": "Worked on .NET BFF implementations, unit testing, Azure DevOps pipelines, release processes, debugging, refactoring, and maintainable enterprise delivery.",
+    "EXP3_DESC4": "Built the latest .NET BFF and microservices, with unit testing, Azure DevOps pipelines, Git, release processes, debugging, refactoring, and maintainable enterprise delivery.",
+    "EXP3_DESC5": "Line manager of the 1DataGroup engineers placed with a global consulting group, between vendors and clients: onboarding, day-to-day task follow-up and one-to-ones, while staying hands-on in the code.",
+    "EXP3_DESC6": "Performance feedback and reporting to the consulting side, timesheets included.",
     "EDU_SECTION_TITLE": "Education",
     "EDU_SCHOOL": "Uni of West Attica",
     "EDU_SCHOOL_SHORT": "Uniwa",
@@ -149,14 +154,14 @@
     "home": {
       "greeting": "Hi, I'm",
       "name": "Georgios Feidakis",
-      "title": "A Senior Software Engineer.",
-      "intro": "I am a software engineer with a passion for web development, drawn to the front end and comfortable enough on the back end to build the services it depends on. Angular is my main subject in enterprise work — where I have spent the last several years and where I am strongest. React and Next.js are what I build with on my own freelance projects."
+      "title": "A Senior Full Stack Engineer, Angular first.",
+      "intro": "I am a full stack engineer who builds the web products people rely on, from the Angular interface to the .NET services behind it. Angular is my main subject, in enterprise systems for banking, insurance and the public sector. Today I also line-manage a team of engineers. React and Next.js are what I use on my own freelance projects."
     },
     "about": {
       "heading": "About me",
       "infoTitle": "Information About me",
       "paragraphs": [
-        "I am a software engineer who is passionate about creating elegant, efficient, and user-friendly web applications. With over 5 years of experience in the industry, I have developed a strong foundation in various programming languages, frameworks, and tools. Angular is my main subject in enterprise work; React and Next.js are what I use for my freelance clients.",
+        "I am a full stack engineer who builds web applications that are clear to use and dependable in production, with 5+ years of experience. Angular is my main subject in enterprise work; React and Next.js are what I use for my freelance clients.",
         "I've always loved computers and tinkering with them, which led me to discover my passion for programming and coding. Despite studying Electrical and Electronic Engineering, I never lost sight of this passion and decided to pursue a career in software engineering to combine my academic background with my creative and technical interests.",
         "When I'm not coding, you'll likely find me out on a run or hitting the gym. I believe that regular exercise is not only essential for physical health, but also for mental clarity, stress relief, and overall well-being."
       ],
@@ -342,7 +347,7 @@
       },
       {
         "name": "SQL",
-        "percent": "65%",
+        "percent": "70%",
         "category": "backend"
       },
       {
@@ -371,13 +376,18 @@
         "category": "backend"
       },
       {
+        "name": ".NET",
+        "percent": "70%",
+        "category": "backend"
+      },
+      {
         "name": ".NET BFF",
-        "percent": "55%",
+        "percent": "70%",
         "category": "backend"
       },
       {
         "name": "C#",
-        "percent": "50%",
+        "percent": "75%",
         "category": "backend"
       },
       {
@@ -517,7 +527,7 @@
       },
       {
         "name": "Prompt Engineering",
-        "percent": "85%",
+        "percent": "80%",
         "category": "ai"
       },
       {
@@ -880,17 +890,26 @@
       {
         "type": "job",
         "date": "10/2025 - present",
-        "title": "Angular Developer / Full Stack",
+        "title": "Full Stack Developer / Line Manager",
         "org": "1DataGroup Technologies",
-        "summary": "Redesigning and modernizing a large-scale eBanking platform: migrating legacy AngularJS to the latest Angular, implementing complex banking workflows, and shipping through Azure DevOps pipelines.",
+        "summary": "Full stack on a large eBanking platform, Angular first: legacy AngularJS migrated to the latest Angular, with the .NET BFF, microservices and SQL behind it. Line manager of the 1DataGroup engineers placed with a global consulting group.",
         "sections": [
           {
-            "title": "REDESIGN & MODERNIZATION OF A LARGE-SCALE EBANKING PLATFORM",
+            "title": "FULL STACK ON A LARGE EBANKING PLATFORM",
             "items": [
-              "Contributed to the redesign and modernization of a large-scale eBanking platform, migrating legacy AngularJS functionality to the latest Angular ecosystem.",
-              "Implemented complex banking workflows across payments, transfers, approvals, and multi-step transactional journeys, ensuring accuracy, usability, and reliable business logic.",
-              "Translated Figma designs into responsive, production-ready Angular interfaces, supporting rebranding, design consistency, and seamless user experience across devices.",
-              "Worked on .NET BFF implementations, unit testing, Azure DevOps pipelines, release processes, debugging, refactoring, and maintainable enterprise delivery."
+              "Build the Angular front end of a large eBanking platform and move it from legacy AngularJS to the latest Angular ecosystem, while the product stays in production.",
+              "Deliver payments, transfers, approvals and multi-step transactional journeys, where accuracy and reliable business logic are not optional.",
+              "Build the .NET BFF and microservices behind the Angular front end, with REST APIs, SQL data access and unit tests.",
+              "Turn Figma designs into responsive, production-ready Angular interfaces for the rebrand.",
+              "Contribute to Azure DevOps pipelines, releases and architecture discussions alongside the engineers who own them."
+            ]
+          },
+          {
+            "title": "LEADING THE 1DATAGROUP ENGINEERS",
+            "items": [
+              "Line-manage the 1DataGroup engineers placed with a global consulting group, from onboarding and day-to-day task follow-up to one-to-ones, while staying hands-on in the code.",
+              "Give performance feedback and keep the consulting side informed on the team.",
+              "Look after the people side of the placement, timesheets included."
             ]
           }
         ],
@@ -956,7 +975,7 @@
         "date": "04/2023 - 10/2025",
         "title": "Angular Developer / DevOps Engineer",
         "org": "Singular Logic S.A",
-        "summary": "Angular development and DevOps across seven platforms — fuel loyalty, eCommerce, elections, ticketing, government travel authorization and an AI low-code product — including the EuroElections 2024 upgrade from Angular 7 to 18.",
+        "summary": "Led the Angular 7 to 18 upgrade of the EuroElections 2024 voting system. Angular and DevOps work across seven platforms, including a Web Forms to Angular refactor behind a BFF, NgRx state and Jenkins and Docker pipelines.",
         "sections": [
           {
             "title": "FUEL LOYALTY PROGRAMME: UI AND STATE UPGRADE (2 BRANDS)",
@@ -973,7 +992,7 @@
             "items": [
               "Refactored the ASPX forms system into a new Angular UI, with a BFF layer as middleware between the frontend and the services behind it.",
               "Delivered two brands from one shared codebase: roughly 90% common functionality with one or two brand-specific features and a distinct UI each.",
-              "Replicated the workflows operators and customers already relied on, so the points programme behaved the same after the rebuild.",
+              "Replicated the workflows operators and customers already relied on, so the points programme behaved the same after the refactor.",
               "Used NgRx Store and Component Store for predictable state, with PrimeNG for the component layer.",
               "Implemented E2E testing to validate the refactored system, and Jenkins pipelines to automate builds across environments."
             ]
@@ -1055,12 +1074,12 @@
         "date": "02/2022 - 04/2023",
         "title": "Angular Developer / Team Leader",
         "org": "Cognity A.E",
-        "summary": "Lead developer on an online insurance sales platform built from three Angular apps, and frontend leader on the refactor of a legacy ASPX banking system into a modern Angular UI.",
+        "summary": "Team leader on an online insurance sales platform of three Angular apps: trained new members, reviewed partner code, ran Azure DevOps deployments. Frontend lead developer on the refactor of a bank's ASPX system into Angular.",
         "sections": [
           {
             "title": "MAINTAINING INSURANCE SALES WEB APP",
             "items": [
-              "Served as lead developer on a team responsible for maintaining and enhancing an online insurance sales project developed using 3 separate Angular apps.",
+              "Served as team leader of the team responsible for maintaining and enhancing an online insurance sales project developed using 3 separate Angular apps.",
               "Conducted code reviews of external partners and trained new team members to ensure consistency and maintain high code quality.",
               "Implemented user-friendly interfaces that allowed customers to compare insurance policies and purchase them easily and securely.",
               "Managed deployments using Azure Dev Ops and provided general support to ensure the apps run smoothly and securely."
@@ -1214,7 +1233,7 @@
             "title": "SELECTED CLIENT WORK",
             "items": [
               "Panousos Boats — a progressive web app for a boat rental business: an interactive chart with GPS guidance, points of interest and a permanent coastal safety zone, gated behind an owner-issued access code.",
-              "Mentorly — a platform where creators, coaches and consultants build and sell digital products: ebooks, courses, consultations and AI agents.",
+              "Mentorly → Duperbot — a creator platform for selling digital products, turned into an AI agent that writes the product, the sales page and the ads, then launches the offer and runs the campaigns.",
               "Habitly — a Greek AI nutrition product where the model drafts plans and recipes while a compiled catalogue owns the numbers.",
               "CoachingSeafarers — maritime coaching: a marketing site and lead funnel built around a five-day email course, with a qualification step that filters unsuitable enquiries before a call is booked.",
               "Health’s Spot, a premium culinary creator platform and a cross-border community platform — health and fitness, hospitality, and community media.",
@@ -1423,54 +1442,58 @@
         }
       },
       {
-        "name": "Mentorly",
+        "name": "Mentorly → Duperbot",
         "slug": "mentorly-platform",
         "type": "freelance",
         "year": "2025 - 2026",
-        "description": "An all-in-one platform where creators, coaches and consultants build and sell digital products — ebooks, courses, consultations, services and AI agents — from one account.",
+        "description": "Started as Mentorly, one account for creators and coaches to sell ebooks, courses and consultations. Turned into Duperbot, an AI agent that writes the product, the sales page and the ads, launches them and keeps the campaigns running.",
         "tech": [
           "React",
           "Vite",
           "TypeScript",
           "Supabase",
+          "Stripe",
           "TanStack Query",
           "React Router"
         ],
-        "image": "shots/mentorly.png",
+        "image": "shots/duperbot.png",
         "github": null,
-        "live": "https://platform.mentorly.gr/",
+        "live": "https://duperbot.com/",
         "highlights": [
-          "Six genuinely different product types behind one authoring flow: ebook, course, video course, consultation, service offer and AI agent.",
-          "AI generation from a short brief — outlines, copy and lessons — so a seller starts from a draft rather than an empty page.",
-          "Bookings that carry calendar, video call and payment in a single flow, rather than three tools stitched together.",
-          "Checkout in multiple currencies with payouts to the seller's bank, and analytics on revenue, conversion and retention.",
-          "A marketplace so sellers can be found by buyers already looking, instead of relying only on their own audience."
+          "Mentorly: six kinds of digital product, from ebooks to booked calls, sold from one account.",
+          "Duperbot: one sentence in, and the agent writes the product, the sales page with checkout and the ad creatives.",
+          "After launch it keeps working: runs the Meta ads, tests new hooks, posts content and logs every change it makes."
         ],
         "caseStudy": {
           "facts": {
             "team": "Freelance engagement",
             "status": "Live"
           },
-          "headline": "Six different businesses — an ebook, a course, a booked call, an AI agent — authored through one interface without it fragmenting into six products.",
-          "context": "Creators, coaches and consultants sell very different things, and normally need a different tool for each: one for courses, one for bookings, one for payments, one for the landing page. The platform sets out to be the single account behind all of them.",
-          "goal": "Let a seller go from an idea to a live, paid offer in one sitting, whichever kind of product they are selling.",
-          "role": "Freelance engagement: built and delivered the platform.",
+          "headline": "From tools a seller operates to an agent that works for the seller, built on the same platform instead of starting over.",
+          "context": "Creators, coaches and consultants sell very different things, and normally need a different tool for each: one for courses, one for bookings, one for payments, one for the landing page. Mentorly became the single account behind all of them. That solved the tools, not the work: the seller still had to write the product, build the page and run the ads alone.",
+          "goal": "First, let a seller go from an idea to a live, paid offer in one sitting, whichever kind of product they sell. Then, with Duperbot, take the building off their hands: the seller describes the idea in one sentence, and the agent builds the offer, launches it and keeps tuning the ads.",
+          "role": "Freelance engagement: built Mentorly, then turned it into Duperbot.",
           "challenges": [
             "Each product type needs its own authoring flow and its own delivery mechanics, while the seller has to experience one coherent product.",
             "A single-page application of this size has to split its routes and data fetching carefully, or the first load pays for the entire catalogue of features.",
             "Auth, storage and data all run through one backend, so access rules have to be right at the data layer rather than only in the interface.",
-            "AI generation has to leave the seller in control of the result, not hand them something they have to undo."
+            "AI generation has to leave the seller in control of the result, not hand them something they have to undo.",
+            "When an agent spends the seller's money on ads, every change it makes has to be visible, along with the reason for it.",
+            "Every task the agent runs costs money, so usage has to be metered and charged in a way the seller can follow.",
+            "The change happened on a product already in use: what worked could not break while the platform changed what it is."
           ],
           "approach": [
-            "Six genuinely different product types behind one authoring flow: ebook, course, video course, consultation, service offer and AI agent.",
-            "AI generation from a short brief — outlines, copy and lessons — so a seller starts from a draft rather than an empty page.",
-            "Bookings that carry calendar, video call and payment in a single flow, rather than three tools stitched together.",
-            "Checkout in multiple currencies with payouts to the seller's bank, and analytics on revenue, conversion and retention.",
-            "A marketplace so sellers can be found by buyers already looking, instead of relying only on their own audience."
+            "Mentorly: six product types behind one authoring flow (ebook, course, video course, consultation, service offer and AI agent), with AI that turns a short brief into a first draft.",
+            "Mentorly: bookings that carry calendar, video call and payment in one flow, checkout in multiple currencies with payouts to the seller's bank, and a marketplace where buyers find sellers.",
+            "Duperbot: one sentence is enough, whether it is a skill, a problem the seller can solve, existing content or a plain prompt. The agent writes and designs the product, the sales page with checkout and the first ad creatives, and the seller can edit any of it.",
+            "Duperbot: launch in one click, with the domain, Stripe checkout, Meta Pixel and email connected.",
+            "Duperbot: after launch the agent keeps working. It runs the Meta ads and moves budget to what sells, tests new hooks, posts content, emails new buyers and logs every change with its reason.",
+            "Duperbot: one plan with monthly credits that the agent spends as it works, topped up in one click."
           ],
           "results": [
-            "Live, with seller signup, product authoring, checkout and dashboards in production.",
-            "One account covers products that would otherwise need separate tools for courses, bookings, payments and the landing page."
+            "Live at duperbot.com. The Mentorly domains now redirect there.",
+            "One account still covers what would otherwise need separate tools: the product, the sales page, checkout, ads and email.",
+            "Duperbot was built on Mentorly's platform, not rewritten from scratch."
           ]
         }
       },
@@ -1810,18 +1833,19 @@
         "type": "corporate",
         "year": "2025",
         "org": "1DataGroup Technologies",
-        "description": "Contributing to the redesign of a large-scale eBanking platform, migrating legacy AngularJS functionality to the current Angular ecosystem while the product stays in production.",
+        "description": "Full stack on the redesign of a large eBanking platform: Angular on the front end, the .NET BFF and microservices behind it, migrating legacy AngularJS to the current Angular ecosystem while the product stays in production.",
         "tech": [
           "Angular",
           "TypeScript",
-          ".NET BFF",
-          "Azure DevOps",
+          ".NET",
+          "C#",
+          "SQL",
           "Figma"
         ],
         "highlights": [
           "Complex banking workflows: payments, transfers, approvals and multi-step transactional journeys.",
           "Figma designs translated into responsive, production-ready interfaces supporting a rebrand.",
-          "Unit testing, release processes and pipeline work alongside feature delivery."
+          "Front end, .NET BFF and microservices, and SQL handled together; pipelines and releases supported alongside the teams that own them."
         ],
         "github": null,
         "live": null,
@@ -1830,11 +1854,11 @@
           "headline": "Moving a large-scale eBanking platform off legacy AngularJS and onto the current Angular ecosystem, while it stays in production.",
           "context": "The platform covers the journeys an eBanking product is expected to have: payments, transfers, approvals and multi-step transactional flows. A large part of it was written in AngularJS and is being brought onto the current Angular ecosystem, with a design refresh landing alongside. Customers keep using the product throughout.",
           "goal": "Carry the existing behaviour onto modern Angular without interrupting the product, and deliver the rebrand in the same pass.",
-          "role": "Angular Developer / Full Stack at 1DataGroup Technologies, working primarily on the Angular side and on the .NET BFF that serves it. The work is ongoing.",
+          "role": "Full Stack Developer / Line Manager at 1DataGroup Technologies. Works on the Angular side, the .NET BFF and microservices that serve it, and SQL. The work is ongoing.",
           "approach": [
             "Complex banking workflows: payments, transfers, approvals and multi-step transactional journeys.",
             "Figma designs translated into responsive, production-ready interfaces supporting a rebrand.",
-            "Unit testing, release processes and pipeline work alongside feature delivery."
+            "Front end, .NET BFF and microservices, and SQL handled together; pipelines and releases supported alongside the teams that own them."
           ],
           "results": [
             "Banking journeys are moving onto modern Angular one flow at a time, with the platform staying available to customers throughout.",
@@ -1905,7 +1929,7 @@
         "type": "corporate",
         "year": "2023 - 2025",
         "org": "Singular Logic S.A",
-        "description": "Rebuilt two brands of a fuel-station points programme from ASPX forms into an Angular UI backed by a BFF, serving both the customers collecting points and the operators managing them.",
+        "description": "Refactored two brands of a fuel-station points programme from ASPX forms into an Angular UI backed by a BFF, serving both the customers collecting points and the operators managing them.",
         "tech": [
           "Angular",
           "NgRx",
@@ -1917,7 +1941,7 @@
         "highlights": [
           "Refactored the ASPX forms system into a new Angular UI, with a BFF layer as middleware between the frontend and the services behind it.",
           "Delivered two brands from one shared codebase: roughly 90% common functionality with one or two brand-specific features and a distinct UI each.",
-          "Replicated the workflows operators and customers already relied on, so the points programme behaved the same after the rebuild.",
+          "Replicated the workflows operators and customers already relied on, so the points programme behaved the same after the refactor.",
           "Used NgRx Store and Component Store for predictable state, with PrimeNG for the component layer.",
           "Implemented E2E testing to validate the refactored system, and Jenkins pipelines to automate builds across environments."
         ],
@@ -1925,14 +1949,14 @@
         "live": null,
         "slug": "fuel-station-crm-angular",
         "caseStudy": {
-          "headline": "Rebuilt two brands of a fuel-station points programme from ASPX forms into Angular with a BFF.",
+          "headline": "Refactored two brands of a fuel-station points programme from ASPX forms into Angular with a BFF.",
           "context": "The client runs a loyalty points programme across four fuel-station brands, used both by the customers collecting points and by the operators administering them. The brands pair up: two share about 90% of their functionality, differing in one or two features and in their own UI, and the same holds for the other two. Two projects covered all four.",
           "goal": "Replace the ASPX interface with an Angular one that keeps every workflow intact, and serve both brands from a shared codebase rather than two forks.",
           "role": "Angular Developer / DevOps Engineer at Singular Logic.",
           "approach": [
             "Refactored the ASPX forms system into a new Angular UI, with a BFF layer as middleware between the frontend and the services behind it.",
             "Delivered two brands from one shared codebase: roughly 90% common functionality with one or two brand-specific features and a distinct UI each.",
-            "Replicated the workflows operators and customers already relied on, so the points programme behaved the same after the rebuild.",
+            "Replicated the workflows operators and customers already relied on, so the points programme behaved the same after the refactor.",
             "Used NgRx Store and Component Store for predictable state, with PrimeNG for the component layer.",
             "Implemented E2E testing to validate the refactored system, and Jenkins pipelines to automate builds across environments."
           ],
@@ -1947,7 +1971,7 @@
           },
           "challenges": [
             "Two brands, one codebase: the shared 90% has to stay genuinely shared while the differing features and separate UIs are expressed as configuration rather than as divergent copies.",
-            "The old ASPX forms encoded years of accumulated behaviour that users depended on daily, so the rebuild had to reproduce it rather than improve on it unasked.",
+            "The old ASPX forms encoded years of accumulated behaviour that users depended on daily, so the refactor had to reproduce it rather than improve on it unasked.",
             "Introducing a BFF layer changes where logic lives: what the old forms did inline has to be split cleanly between frontend and middleware.",
             "A points programme has two very different audiences in the same product — customers and operators — with different permissions and different expectations of the same data."
           ]
@@ -2196,7 +2220,7 @@
         "type": "corporate",
         "year": "2022",
         "org": "Cognity A.E",
-        "description": "Lead developer on an online insurance sales product built from three separate Angular applications, where customers compare policies and buy them directly.",
+        "description": "Team leader on an online insurance sales product built from three separate Angular applications, where customers compare policies and buy them directly.",
         "tech": [
           "Angular",
           "TypeScript",
@@ -2243,7 +2267,7 @@
         "type": "corporate",
         "year": "2022",
         "org": "Cognity A.E",
-        "description": "Frontend leader on the rebuild of a bank's internal ASPX forms system into an Angular UI backed by a BFF.",
+        "description": "Frontend lead developer on the refactor of a bank's internal ASPX forms system into an Angular UI backed by a BFF.",
         "tech": [
           "Angular",
           "Angular Material",
@@ -2251,7 +2275,7 @@
           "BFF"
         ],
         "highlights": [
-          "Rebuilt the system from scratch in Angular with the Material component library.",
+          "Refactored the system into Angular with the Material component library.",
           "Worked with stakeholders to turn their requirements into a responsive interface.",
           "Coordinated the other frontend developers and integrated with the bank's existing systems."
         ],
@@ -2259,12 +2283,12 @@
         "live": null,
         "slug": "bank-system-angular-rebuild",
         "caseStudy": {
-          "headline": "Frontend leader on rebuilding a bank's internal system from ASPX forms into Angular with a BFF.",
-          "context": "A bank's internal system ran on outdated ASPX forms. It was rebuilt from scratch as an Angular UI with the Material component library, with a BFF layer introduced between the frontend and the systems behind it, following the architect's direction.",
+          "headline": "Frontend lead developer on refactoring a bank's internal system from ASPX forms into Angular with a BFF.",
+          "context": "A bank's internal system ran on outdated ASPX forms. It was refactored into an Angular UI with the Material component library, with a BFF layer introduced between the frontend and the systems behind it, following the architect's direction.",
           "goal": "Turn stakeholder requirements into a modern responsive interface that integrates with the systems already in place.",
           "role": "Frontend leader, as Angular Developer / Team Leader at Cognity.",
           "approach": [
-            "Rebuilt the system from scratch in Angular with the Material component library.",
+            "Refactored the system into Angular with the Material component library.",
             "Worked with stakeholders to turn their requirements into a responsive interface.",
             "Coordinated the other frontend developers and integrated with the bank's existing systems."
           ],
@@ -2277,7 +2301,7 @@
             "status": "In production and in use"
           },
           "challenges": [
-            "Internal banking tools carry workflows staff use all day; the rebuild had to respect those habits rather than reinvent them.",
+            "Internal banking tools carry workflows staff use all day; the refactor had to respect those habits rather than reinvent them.",
             "Introducing a BFF means deciding what belongs in the frontend and what belongs in middleware, on a system whose logic used to live inside the forms.",
             "Coordinating other frontend developers while the architecture was still being set by the architect."
           ]
@@ -2467,7 +2491,7 @@
         "phone": "+306987106768",
         "email": "gfeidakis@outlook.com",
         "org": "1DataGroup Technologies",
-        "title": "Senior Software Engineer",
+        "title": "Senior Full Stack Engineer",
         "bday": "29/12/1997",
         "url": "https://geofeid.github.io/portfolio/",
         "linkedin": "www.linkedin.com/in/gfeidakis"

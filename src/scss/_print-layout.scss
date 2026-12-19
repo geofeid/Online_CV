@@ -1,5 +1,6 @@
 @use 'sass:map';
 @use 'variables';
+@use 'print-icons';
 
 // Shared A4 print layout. Used two ways:
 // - print.scss includes it at top level (print.html: A4 preview on screen + print)
@@ -10,10 +11,25 @@
 // under 794/950) so the sheet holds on one page on any renderer. No shrink-to-fit.
 
 $sidebar-width: 70mm;
+// Print text colours: the palette's own hues with lightness moved for contrast (body at AA 5:1 so titles stand out, contact at 7:1 AAA, blue titles at AA).
+// Decoration (dots, bars, icons) keeps the original accent.
+$print-text: #5e6b7f;    // body on light, 5.0:1 (AA): lighter than 7:1 so the titles stand out
+$print-role: #1B75BB;    // role titles on light (accent hue), 4.55:1
+$print-heading: #1F6FD1; // section headings on light (title hue), 4.6:1
+$print-on-dark: #b4bcc8; // contact text on the dark sidebar (text-muted hue), 7.05:1
 
 @mixin layout {
   html {
-    font-size: 13.4px;
+    font-size: 14.5px;
+  }
+
+  @include print-icons.icons;
+
+  // Print-only overrides blank an entry's provider or a soft skill; hide the empty row.
+  .timeline:has(> .left-tl-content > .tl-title:empty),
+  .soft-skills-section li:has(.skill-title:empty),
+  .languages-section li:has(.skill-title:empty) {
+    display: none;
   }
 
   body {
@@ -107,6 +123,13 @@ $sidebar-width: 70mm;
     padding-top: 0;
   }
 
+  // Six hobbies in two columns (three per column does not fit 70mm): frees sidebar height for a larger type size.
+  .hobbies-section ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 0.6rem;
+  }
+
   .contact-info ul li,
   .soft-skills-section ul li,
   .languages-section ul li,
@@ -114,7 +137,7 @@ $sidebar-width: 70mm;
     display: flex;
     align-items: center;
     gap: 0.4rem;
-    color: map.get(variables.$colors, text-muted);
+    color: $print-on-dark;
     font-size: 0.9rem;
     margin-bottom: 0.305rem;
     padding: 0;
@@ -166,28 +189,31 @@ $sidebar-width: 70mm;
   }
 
   .right-title {
-    font-size: 1rem;
+    font-size: 1.08rem;
     text-transform: uppercase;
-    color: map.get(variables.$colors, title);
+    color: $print-heading;
+    // Bold restores the title/body hierarchy that the darker AA colours flattened.
+    font-family: 'Poppins Bold', variables.$font-family;
+    font-weight: 700;
     margin-bottom: 0.6rem;
-    position: relative;
+    // No position: relative on text: Chrome writes positioned elements to the PDF after the rest,
+    // which scrambles the reading order for ATS parsers. The rule is a flex item instead.
+    display: flex;
+    align-items: center;
 
     &::after {
       content: "";
-      position: absolute;
-      width: 62%;
+      flex: 0 0 62%;
+      margin-left: auto;
       height: 0.08rem;
       background-color: map.get(variables.$colors, secondary);
       border-radius: 6px;
-      right: 0;
-      top: 50%;
-      transform: translateY(-50%);
     }
   }
 
   .para {
     margin-bottom: 0.7rem;
-    color: map.get(variables.$colors, text-muted);
+    color: $print-text;
     font-size: 0.75rem;
     line-height: 1.3rem;
   }
@@ -198,7 +224,7 @@ $sidebar-width: 70mm;
 
   .timeline {
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 0.7fr 2fr; // narrow left column: role texts get ~12% more width
   }
 
   .tl-title {
@@ -215,42 +241,41 @@ $sidebar-width: 70mm;
   }
 
   .tl-title-2 {
-    font-size: 0.8rem;
+    font-size: 0.87rem;
 
     &:not(:first-child) {
       margin-top: 0.45rem;
     }
 
-    color: map.get(variables.$colors, accent);
+    color: $print-role;
     text-transform: uppercase;
     margin-bottom: 0.2rem;
-    position: relative;
-    font-family: variables.$font-family;
-    font-weight: 600;
+    font-family: 'Poppins Bold', variables.$font-family; // see .right-title
+    font-weight: 700;
     letter-spacing: 0.3px;
 
+    // Timeline dot, centred 0.8rem left of the title: a float whose margin box ends at the text edge
+    // (not absolute: see .right-title).
     &::before {
       content: "";
-      position: absolute;
+      float: left;
       width: 0.7rem;
       height: 0.7rem;
+      margin-left: -1.15rem;
+      margin-right: 0.45rem;
       background-color: map.get(variables.$colors, accent);
       border-radius: 50%;
-      transform: translateX(-50%);
-      left: -0.8rem;
-      top: auto;
     }
   }
 
   .tl-content {
     border-left: 2px solid map.get(variables.$colors, secondary);
     padding-left: 0.75rem;
-    position: relative;
     padding-bottom: 0.6rem;
 
     p {
       font-size: 0.75rem;
-      color: map.get(variables.$colors, text-muted);
+      color: $print-text;
       line-height: 1.3rem;
       margin-bottom: 0.3rem;
     }
@@ -258,6 +283,10 @@ $sidebar-width: 70mm;
 
   .link {
     text-decoration: underline;
+    // Drop the underline below the descenders (g, p, y) so it does not cut through them.
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    text-decoration-skip-ink: auto;
     color: inherit;
   }
 
@@ -351,7 +380,7 @@ $sidebar-width: 70mm;
   }
 
   .timeline {
-    grid-template-columns: 1fr 2fr !important;
+    grid-template-columns: 0.7fr 2fr !important;
   }
 
   .tl-title {

@@ -70,6 +70,26 @@
   src: url(../fonts/poppins-600-latin.woff2) format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+/* Bold 700 under its own family name, so only the print titles that ask for it use it:
+   in the 'Poppins' family it would also turn the online page's default-bold headings (now 600) into 700. */
+/* latin-ext */
+@font-face {
+  font-family: "Poppins Bold";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/poppins-700-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins Bold";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/poppins-700-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 @font-face {
   font-family: "Font Awesome 6 Free";
   font-style: normal;
@@ -785,10 +805,10 @@ body {
   width: 70%;
 }
 .progress-bar .be-progress {
-  width: 50%;
+  width: 75%;
 }
 .progress-bar .prompt-progress {
-  width: 85%;
+  width: 80%;
 }
 .progress-bar .agents-progress {
   width: 60%;
@@ -959,7 +979,71 @@ body {
 
 @media print {
   html {
-    font-size: 13.4px;
+    font-size: 14.5px;
+  }
+  .fa-solid::before, .fa-regular::before, .fa-brands::before {
+    content: "";
+    display: inline-block;
+    height: 1em;
+    vertical-align: -0.125em;
+    background: no-repeat center/100% 100%;
+  }
+  .fa-phone::before {
+    width: 1em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 512 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M165 423Q159 438 146 444Q132 450 117 447L29 423Q2 413 0 384Q1 259 61 158Q121 57 222 -3Q323 -63 448 -64Q477 -62 487 -35L511 53Q514 68 508 82Q502 95 487 101L391 141Q364 150 345 129L305 80Q252 105 210 146Q169 188 144 241L193 281Q214 300 205 327L165 423Z'/%3E%3C/svg%3E");
+  }
+  .fa-envelope::before {
+    width: 1em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 512 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M64 336Q49 335 48 320V298L221 156Q237 144 256 144Q276 144 292 156L464 298V320Q463 335 448 336H64ZM48 236V64V236V64Q49 49 64 48H448Q463 49 464 64V236L322 119Q292 96 256 96Q220 96 190 119L48 236ZM0 320Q1 347 19 365Q37 383 64 384H448Q475 383 493 365Q511 347 512 320V64Q511 37 493 19Q475 1 448 0H64Q37 1 19 19Q1 37 0 64V320Z'/%3E%3C/svg%3E");
+  }
+  .fa-linkedin::before {
+    width: 0.875em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 448 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M416 416H32H416H32Q18 416 9 407Q0 397 0 384V0Q0 -13 9 -23Q18 -32 32 -32H416Q430 -32 439 -23Q448 -13 448 0V384Q448 397 439 407Q430 416 416 416ZM135 32H69H135H69V246H136V32ZM102 275Q86 275 75 286Q64 297 64 313Q64 330 75 341Q86 352 102 352Q119 352 129 341Q140 330 141 313Q140 297 129 286Q119 275 102 275ZM384 32H318H384H318V136Q319 156 313 174Q308 191 283 193Q258 192 250 176Q243 160 244 138V32H177V246H241V217H242Q248 230 264 240Q280 251 305 251Q354 250 370 222Q386 193 384 149V32Z'/%3E%3C/svg%3E");
+  }
+  .fa-github::before {
+    width: 0.9688em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 496 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M166 51Q165 47 161 47Q155 47 155 51Q156 54 160 54Q165 54 166 51ZM135 55Q134 52 139 50Q144 49 145 52Q146 56 141 57Q136 58 135 55ZM179 57Q174 56 174 52Q175 49 180 49Q185 51 185 54Q184 57 179 57ZM245 440Q138 438 70 370Q2 302 0 196Q1 111 47 47Q93 -17 170 -43Q188 -44 187 -31Q187 -27 187 -16Q187 7 187 30Q185 30 168 28Q150 27 130 32Q110 38 102 60Q102 62 94 76Q86 89 74 97Q72 98 66 105Q59 111 76 112Q77 113 90 108Q103 104 114 86Q132 59 153 59Q175 59 187 65Q191 89 203 99Q159 101 126 121Q93 140 91 210Q91 230 97 243Q102 256 114 268Q112 274 110 292Q108 310 117 336Q135 339 159 325Q184 312 186 309Q186 309 186 309Q216 318 249 318Q281 318 312 309Q312 310 325 318Q337 326 353 332Q369 339 381 336Q390 310 388 292Q386 274 383 268Q395 256 402 243Q409 230 409 210Q408 162 392 139Q375 117 349 109Q323 101 294 99Q310 88 311 53Q311 16 311 -13Q311 -26 311 -31Q310 -44 328 -43Q404 -17 450 47Q495 111 496 196Q495 266 462 321Q428 376 372 408Q315 439 245 440ZM97 95Q95 93 98 90Q101 87 103 89Q105 91 102 94Q100 97 97 95ZM86 103Q86 101 89 99Q92 98 93 100Q94 102 91 104Q88 105 86 103ZM119 68Q117 65 120 61Q124 58 127 60Q128 63 125 67Q121 70 119 68ZM107 82Q105 80 107 76Q110 73 113 74Q115 76 113 80Q110 84 107 82Z'/%3E%3C/svg%3E");
+  }
+  .fa-globe::before {
+    width: 1em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 512 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M352 192Q352 159 349 128H163Q160 159 160 192Q160 225 163 256H349Q352 225 352 192ZM381 256H504H381H504Q512 225 512 192Q512 159 504 128H381Q384 159 384 192Q384 225 381 256ZM493 288H377H493H377Q361 386 321 440Q381 423 426 384Q470 344 493 288ZM344 288H168H344H168Q177 343 195 383Q211 418 228 434Q245 449 256 448Q267 449 284 434Q301 418 317 383Q335 343 344 288ZM135 288H19H135H19Q42 344 86 384Q131 423 191 440Q151 386 135 288ZM8 256H131H8H131Q128 225 128 192Q128 159 131 128H8Q0 159 0 192Q0 225 8 256ZM195 1Q177 41 168 96H344Q335 41 317 1Q301 -34 284 -50Q267 -65 256 -64Q245 -65 228 -50Q211 -34 195 1ZM135 96Q151 -2 191 -56Q131 -39 86 0Q42 40 19 96H135ZM493 96Q470 40 426 0Q381 -39 322 -56Q361 -2 377 96H494Z'/%3E%3C/svg%3E");
+  }
+  .fa-file::before {
+    width: 0.75em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 384 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M0 384Q1 411 19 429Q37 447 64 448H224V320Q224 306 233 297Q242 288 256 288H384V0Q383 -27 365 -45Q347 -63 320 -64H64Q37 -63 19 -45Q1 -27 0 0V384ZM384 320H256H384H256V448L384 320Z'/%3E%3C/svg%3E");
+  }
+  .fa-location-dot::before {
+    width: 0.75em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 384 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M216 -51Q243 -18 282 38Q321 93 352 152Q382 211 384 256Q382 338 328 392Q274 446 192 448Q110 446 56 392Q2 338 0 256Q2 211 32 152Q63 93 102 38Q141 -18 168 -51Q178 -63 192 -63Q206 -63 216 -51ZM192 320Q228 319 247 288Q265 256 247 224Q228 193 192 192Q156 193 137 224Q119 256 137 288Q156 319 192 320Z'/%3E%3C/svg%3E");
+  }
+  .fa-person-walking::before {
+    width: 0.625em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 320 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M160 400Q161 427 184 442Q208 454 232 442Q255 427 256 400Q255 373 232 358Q208 346 184 358Q161 373 160 400ZM127 249Q126 248 125 248Q124 248 124 247L116 244Q90 232 81 206L78 198Q74 185 62 180Q51 174 38 178Q25 182 19 194Q14 205 18 218L20 226Q39 279 90 303L98 306Q129 320 164 320Q198 320 225 302Q252 283 266 252L281 215L302 205Q314 198 318 186Q322 174 317 162Q310 150 298 146Q286 142 274 147L247 161Q231 169 224 185L215 208L195 143L245 89Q253 80 256 68L279 -24Q282 -37 275 -48Q269 -59 256 -63Q242 -66 231 -59Q221 -53 217 -40L195 48L124 126Q102 152 110 185L126 249ZM69 50 94 112 69 50 94 112Q97 108 101 104L141 59L127 23Q123 14 116 7L55 -55Q45 -64 32 -64Q19 -64 9 -55Q0 -45 0 -32Q0 -19 9 -9L69 50Z'/%3E%3C/svg%3E");
+  }
+  .fa-plane::before {
+    width: 1.125em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 576 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M482 256Q511 255 542 237Q573 219 576 192Q573 164 542 146Q511 129 482 128H366L265 -48Q256 -63 237 -64H181Q163 -61 166 -44L215 128H112L69 70Q64 64 56 64H14Q1 65 0 78Q0 80 1 82L32 192L1 302Q0 304 0 306Q1 319 14 320H56Q64 320 69 314L112 256H215L166 428Q163 445 181 448H237Q256 447 265 432L366 256H482Z'/%3E%3C/svg%3E");
+  }
+  .fa-magnifying-glass::before {
+    width: 1em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 512 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M416 240Q415 170 376 117L503 -9Q512 -19 512 -32Q512 -45 503 -55Q493 -64 480 -64Q467 -64 457 -55L331 72Q278 33 208 32Q120 34 61 93Q2 152 0 240Q2 328 61 387Q120 446 208 448Q296 446 355 387Q414 328 416 240ZM208 96Q247 96 280 115Q313 134 333 168Q352 202 352 240Q352 278 333 312Q313 346 280 365Q247 384 208 384Q169 384 136 365Q103 346 83 312Q64 278 64 240Q64 202 83 168Q103 134 136 115Q169 96 208 96Z'/%3E%3C/svg%3E");
+  }
+  .fa-hands-praying::before {
+    width: 1.25em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 640 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M351 443Q356 446 361 447Q368 449 375 447Q387 444 395 434L515 254Q528 234 528 209V136Q529 125 539 121L618 94Q639 86 640 64V-32Q640 -48 628 -57Q615 -67 600 -63L431 -18Q388 -6 363 28Q337 61 336 106V224Q336 238 345 247Q354 256 368 256Q382 256 391 247Q400 238 400 224V144Q401 129 416 128Q431 129 432 144V229Q432 240 427 249L340 400Q338 404 337 409Q335 416 337 423Q340 436 351 443ZM289 443Q300 436 303 423Q305 416 303 409Q302 404 300 400L213 249Q208 239 208 229V144Q209 129 224 128Q239 129 240 144V224Q240 238 249 247Q258 256 272 256Q286 256 295 247Q304 238 304 224V106Q303 61 278 28Q252 -6 209 -18L40 -63Q25 -67 13 -57Q0 -48 0 -32V64Q1 86 22 94L101 121Q111 125 112 136V209Q112 234 125 254L245 433Q253 444 265 447Q272 449 279 447Q284 446 289 443Z'/%3E%3C/svg%3E");
+  }
+  .fa-book-open-reader::before {
+    width: 1em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 512 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M160 352Q160 378 173 400Q186 422 208 435Q231 448 256 448Q281 448 304 435Q326 422 339 400Q352 378 352 352Q352 326 339 304Q326 282 304 269Q281 256 256 256Q231 256 208 269Q186 282 173 304Q160 326 160 352ZM240 200V-64V200V-64L192 -40Q160 -24 125 -21L29 -11Q2 -6 0 21V224Q0 238 9 247Q18 256 32 256H62Q160 255 240 200ZM272 -64V200V-64V200Q352 255 450 256H480Q494 256 503 247Q512 238 512 224V21Q510 -6 483 -11L387 -20Q352 -24 320 -40L272 -64Z'/%3E%3C/svg%3E");
+  }
+  .fa-handshake::before {
+    width: 1.25em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -448 640 512'%3E%3Cpath transform='scale%281 -1%29' fill='%232D9CDB' d='M323 363 227 284 323 363 227 284Q214 274 212 259Q211 244 220 231Q230 218 246 216Q261 213 275 223L374 301Q387 309 397 298Q405 286 394 275L373 259L512 131V320H511L507 322L435 369Q411 384 383 384Q350 384 323 363ZM346 238 294 198 346 238 294 198Q270 180 241 184Q213 188 194 212Q177 236 181 263Q184 290 206 309L290 376Q272 384 253 384Q224 384 200 368L128 320V96H156L248 13Q263 -1 282 0Q301 1 315 16Q324 25 327 36L344 21Q359 7 378 8Q397 9 411 24Q418 31 421 40Q436 30 453 32Q471 34 483 48Q497 63 496 82Q495 101 480 115L346 238ZM16 320Q1 319 0 304V96Q0 82 9 73Q18 64 32 64H64Q78 64 87 73Q96 82 96 96V320H16ZM48 128Q63 127 64 112Q63 97 48 96Q33 97 32 112Q33 127 48 128ZM544 320V96V320V96Q544 82 553 73Q562 64 576 64H608Q622 64 631 73Q640 82 640 96V304Q639 319 624 320H544ZM576 112Q577 127 592 128Q607 127 608 112Q607 97 592 96Q577 97 576 112Z'/%3E%3C/svg%3E");
+  }
+  .timeline:has(> .left-tl-content > .tl-title:empty),
+  .soft-skills-section li:has(.skill-title:empty),
+  .languages-section li:has(.skill-title:empty) {
+    display: none;
   }
   body {
     font-size: 0.75rem;
@@ -1039,6 +1123,11 @@ body {
   .tech-skills-section ul {
     padding-top: 0;
   }
+  .hobbies-section ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 0.6rem;
+  }
   .contact-info ul li,
   .soft-skills-section ul li,
   .languages-section ul li,
@@ -1046,7 +1135,7 @@ body {
     display: flex;
     align-items: center;
     gap: 0.4rem;
-    color: #718096;
+    color: #b4bcc8;
     font-size: 0.9rem;
     margin-bottom: 0.305rem;
     padding: 0;
@@ -1108,10 +1197,10 @@ body {
     width: 70%;
   }
   .be-progress {
-    width: 50%;
+    width: 75%;
   }
   .prompt-progress {
-    width: 85%;
+    width: 80%;
   }
   .agents-progress {
     width: 60%;
@@ -1122,26 +1211,26 @@ body {
     font-size: 0.76rem;
   }
   .right-title {
-    font-size: 1rem;
+    font-size: 1.08rem;
     text-transform: uppercase;
-    color: #2F80ED;
+    color: #1F6FD1;
+    font-family: "Poppins Bold", "Poppins", sans-serif;
+    font-weight: 700;
     margin-bottom: 0.6rem;
-    position: relative;
+    display: flex;
+    align-items: center;
   }
   .right-title::after {
     content: "";
-    position: absolute;
-    width: 62%;
+    flex: 0 0 62%;
+    margin-left: auto;
     height: 0.08rem;
     background-color: #ccc;
     border-radius: 6px;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
   }
   .para {
     margin-bottom: 0.7rem;
-    color: #718096;
+    color: #5e6b7f;
     font-size: 0.75rem;
     line-height: 1.3rem;
   }
@@ -1150,7 +1239,7 @@ body {
   }
   .timeline {
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 0.7fr 2fr;
   }
   .tl-title {
     font-size: 0.8rem;
@@ -1164,45 +1253,45 @@ body {
     display: none;
   }
   .tl-title-2 {
-    font-size: 0.8rem;
+    font-size: 0.87rem;
   }
   .tl-title-2:not(:first-child) {
     margin-top: 0.45rem;
   }
   .tl-title-2 {
-    color: #2D9CDB;
+    color: #1B75BB;
     text-transform: uppercase;
     margin-bottom: 0.2rem;
-    position: relative;
-    font-family: "Poppins", sans-serif;
-    font-weight: 600;
+    font-family: "Poppins Bold", "Poppins", sans-serif;
+    font-weight: 700;
     letter-spacing: 0.3px;
   }
   .tl-title-2::before {
     content: "";
-    position: absolute;
+    float: left;
     width: 0.7rem;
     height: 0.7rem;
+    margin-left: -1.15rem;
+    margin-right: 0.45rem;
     background-color: #2D9CDB;
     border-radius: 50%;
-    transform: translateX(-50%);
-    left: -0.8rem;
-    top: auto;
   }
   .tl-content {
     border-left: 2px solid #ccc;
     padding-left: 0.75rem;
-    position: relative;
     padding-bottom: 0.6rem;
   }
   .tl-content p {
     font-size: 0.75rem;
-    color: #718096;
+    color: #5e6b7f;
     line-height: 1.3rem;
     margin-bottom: 0.3rem;
   }
   .link {
     text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    text-decoration-skip-ink: auto;
     color: inherit;
   }
   .phone {
@@ -1293,7 +1382,7 @@ body {
     height: 0.08rem !important;
   }
   .timeline {
-    grid-template-columns: 1fr 2fr !important;
+    grid-template-columns: 0.7fr 2fr !important;
   }
   .tl-title {
     font-size: 0.8rem !important;
