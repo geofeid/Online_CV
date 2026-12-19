@@ -80,9 +80,9 @@
     "EXP2_DATES": "Apr 2023 - Oct 2025",
     "EXP2_DESC1": "Developed scalable Angular applications across travel authorization, ticketing, eCommerce, government, ERP, and fuel management platforms, addressing diverse business and user needs, with RxJS and NgRx Store, ComponentStore or SignalStore state management.",
     "EXP2_DESC2": "Built reusable, templated frontend solutions using custom Angular components and integrated APIs to support dynamic data, user interactions, and platform-specific workflows. Built and maintained Jenkins / Docker CI/CD pipelines, images, deployments, releases.",
-    "EXP2_DESC3": "Led the refactoring and upgrade of the live EuroElections 2024 voting system from Angular 7 to 18 using Angular Signals, improving performance and maintainability.",
+    "EXP2_DESC3": "Led the refactoring and upgrade of the live EuroElections 2024 voting count system from Angular 7 to 18 using Angular Signals, improving performance and maintainability.",
     "EXP2_DESC4": "Developed the ERP design system and theme, and refactored the Nx-based fuel station systems using NgRx, responsive design, Jenkins, Docker, and CI/CD practices.",
-    "EXP2_DESC5": "Refactored a two-brand fuel loyalty programme from ASP.NET Web Forms to Angular behind a BFF, made it responsive and added the NgRx state management it lacked, with E2E tests, advising the .NET backend team and contributing to its code.",
+    "EXP2_DESC5": "Refactored two brands of a fuel loyalty programme from ASP.NET Web Forms to Angular behind a BFF, with NgRx and E2E tests, advising the .NET backend team and contributing to its code; upgraded the other two brands in place with a responsive UI and the NgRx state management they lacked.",
     "EXP2_DESC6": "Built a templated eCommerce frontend in Nx with server-side rendering (SSR) and a government travel authorization platform from scratch, plus ticketing components.",
     "EXP3_COMPANY": "1DataGroup Technologies",
     "EXP3_COMPANY_SHORT": "1DataGroup",
@@ -162,7 +162,7 @@
       "infoTitle": "Information About me",
       "paragraphs": [
         "I am a full stack engineer who builds web applications that are clear to use and dependable in production, with 5+ years of experience. Angular is my main subject in enterprise work; React and Next.js are what I use for my freelance clients.",
-        "I've always loved computers and tinkering with them, which led me to discover my passion for programming and coding. Despite studying Electrical and Electronic Engineering, I never lost sight of this passion and decided to pursue a career in software engineering to combine my academic background with my creative and technical interests.",
+        "I've always loved computers and tinkering with them, which led me to discover my passion for programming and coding. Despite studying Electrical and Electronics Engineering, I never lost sight of this passion and decided to pursue a career in software engineering to combine my academic background with my creative and technical interests.",
         "When I'm not coding, you'll likely find me out on a run or hitting the gym. I believe that regular exercise is not only essential for physical health, but also for mental clarity, stress relief, and overall well-being."
       ],
       "stats": [
@@ -288,6 +288,36 @@
       {
         "name": "NgRx",
         "percent": "75%",
+        "category": "frontend"
+      },
+      {
+        "name": "NgRx ComponentStore",
+        "percent": "75%",
+        "category": "frontend"
+      },
+      {
+        "name": "SignalStore",
+        "percent": "75%",
+        "category": "frontend"
+      },
+      {
+        "name": "Nx",
+        "percent": "75%",
+        "category": "frontend"
+      },
+      {
+        "name": "SSR",
+        "percent": "65%",
+        "category": "frontend"
+      },
+      {
+        "name": "Unit testing",
+        "percent": "70%",
+        "category": "frontend"
+      },
+      {
+        "name": "E2E testing",
+        "percent": "65%",
         "category": "frontend"
       },
       {
@@ -744,6 +774,11 @@
         "name": "Public speaking",
         "percent": "65%",
         "category": "soft"
+      },
+      {
+        "name": "Agile / Scrum",
+        "percent": "85%",
+        "category": "soft"
       }
     ],
     "timeline": [
@@ -897,7 +932,7 @@
           {
             "title": "FULL STACK ON A LARGE EBANKING PLATFORM",
             "items": [
-              "Build the Angular front end of a large eBanking platform and move it from legacy AngularJS to the latest Angular ecosystem, while the product stays in production.",
+              "Build the Angular front end of a large eBanking platform and move it from legacy AngularJS to the latest Angular ecosystem, with SignalStore state management, while the product stays in production.",
               "Deliver payments, transfers, approvals and multi-step transactional journeys, where accuracy and reliable business logic are not optional.",
               "Build the .NET BFF and microservices behind the Angular front end, with REST APIs, SQL data access and unit tests.",
               "Turn Figma designs into responsive, production-ready Angular interfaces for the rebrand.",
@@ -907,7 +942,7 @@
           {
             "title": "LEADING THE 1DATAGROUP ENGINEERS",
             "items": [
-              "Line-manage the 1DataGroup engineers placed with a global consulting group, from onboarding and day-to-day task follow-up to one-to-ones, while staying hands-on in the code.",
+              "Line-manage the 1DataGroup engineers placed with a global consulting group, between vendors and clients, from onboarding and day-to-day task follow-up to one-to-ones, while staying hands-on in the code.",
               "Give performance feedback and keep the consulting side informed on the team.",
               "Look after the people side of the placement, timesheets included."
             ]
@@ -975,7 +1010,7 @@
         "date": "04/2023 - 10/2025",
         "title": "Angular Developer / DevOps Engineer",
         "org": "Singular Logic S.A",
-        "summary": "Led the Angular 7 to 18 upgrade of the EuroElections 2024 voting system. Angular and DevOps work across seven platforms, including a Web Forms to Angular refactor behind a BFF, NgRx state and Jenkins and Docker pipelines.",
+        "summary": "Led the Angular 7 to 18 upgrade of the EuroElections 2024 voting count system. Angular and DevOps work across seven platforms, including a Web Forms to Angular refactor behind a BFF, NgRx state and Jenkins and Docker pipelines.",
         "sections": [
           {
             "title": "FUEL LOYALTY PROGRAMME: UI AND STATE UPGRADE (2 BRANDS)",
@@ -984,7 +1019,8 @@
               "Introduced NgRx Store and Component Store so data flows predictably between components.",
               "Made the interface responsive for mobile and tablet, which the previous UI did not support.",
               "Carried a new colour palette across every component and page as part of the rebrand.",
-              "Structured the work so future features could be added without another rewrite, with code reviews and Jenkins CI/CD supporting the change."
+              "Structured the work so future features could be added without another rewrite, with code reviews and Jenkins CI/CD supporting the change.",
+              "Worked in the Nx-based fuel station codebase."
             ]
           },
           {
@@ -994,11 +1030,13 @@
               "Delivered two brands from one shared codebase: roughly 90% common functionality with one or two brand-specific features and a distinct UI each.",
               "Replicated the workflows operators and customers already relied on, so the points programme behaved the same after the refactor.",
               "Used NgRx Store and Component Store for predictable state, with PrimeNG for the component layer.",
-              "Implemented E2E testing to validate the refactored system, and Jenkins pipelines to automate builds across environments."
+              "Implemented E2E testing to validate the refactored system, and Jenkins pipelines to automate builds across environments.",
+              "Advised the .NET backend team and contributed to its code.",
+              "Worked in the Nx-based fuel station codebase."
             ]
           },
           {
-            "title": "UPGRADING THE EUROELECTIONS 2024 VOTING SYSTEM",
+            "title": "UPGRADING THE EUROELECTIONS 2024 VOTING COUNT SYSTEM",
             "items": [
               "Led the refactoring and upgrade of the EuroElections 2024 voting count system from Angular 7 to Angular 18, modernizing a legacy production codebase.",
               "Migrated legacy patterns to standalone components and modern Angular APIs across the application.",
@@ -1010,7 +1048,7 @@
           {
             "title": "TEMPLATED ECOMMERCE PLATFORM FRONTEND",
             "items": [
-              "Built a reusable, templated frontend for eCommerce platforms using custom Angular components.",
+              "Built a reusable, templated eCommerce frontend from scratch in Nx, with server-side rendering (SSR) and custom Angular components.",
               "Designed the templating so multiple storefronts could be served from the same codebase while keeping brand consistency per platform.",
               "Integrated REST APIs to support dynamic data, user interactions, and platform-specific workflows.",
               "Implemented fully responsive layouts for desktop, tablet, and mobile.",
@@ -1040,6 +1078,19 @@
               "Worked inside an external client's own codebase on the frontend of their AI-driven low-code platform.",
               "Built and maintained Angular interfaces styled with LESS, following the conventions already established in the product.",
               "Delivered alongside the client's own developers as part of the wider team."
+            ]
+          },
+          {
+            "title": "ERP DESIGN SYSTEM AND THEME",
+            "items": [
+              "Developed the design system and theme of an ERP product's Angular frontend."
+            ]
+          },
+          {
+            "title": "ACROSS THE PLATFORMS",
+            "items": [
+              "Used RxJS with NgRx Store, ComponentStore or SignalStore, depending on the platform's needs.",
+              "Built and maintained the Jenkins / Docker CI/CD: pipelines, images, deployments and releases."
             ]
           }
         ],
@@ -1082,16 +1133,20 @@
               "Served as team leader of the team responsible for maintaining and enhancing an online insurance sales project developed using 3 separate Angular apps.",
               "Conducted code reviews of external partners and trained new team members to ensure consistency and maintain high code quality.",
               "Implemented user-friendly interfaces that allowed customers to compare insurance policies and purchase them easily and securely.",
-              "Managed deployments using Azure Dev Ops and provided general support to ensure the apps run smoothly and securely."
+              "Managed deployments using Azure Dev Ops and provided general support to ensure the apps run smoothly and securely.",
+              "Extended a config-driven stepper of reusable components and dynamic reactive forms.",
+              "Covered the three Angular apps and their purchase flows, working directly with the insurer's APIs.",
+              "Used RxJS, NgRx Store / ComponentStore and unit tests on both the insurance and banking projects.",
+              "Enforced frontend best practices and mentored junior developers."
             ]
           },
           {
             "title": "REFACTORING OLD BANK INTERNAL SYSTEM",
             "items": [
-              "Refactor an outdated ASPX form system from scratch using Angular in combination with the material library as a front-end leader, following the recommendations of the Architect.",
+              "Refactored an outdated ASPX form system into Angular with the Material library as frontend lead developer, following the Architect's recommendations, while advising the .NET backend team and contributing to its code.",
               "Worked closely with stakeholders to understand their requirements and translate them into a modern and responsive UI design.",
               "Collaborated with backend developers to ensure seamless integration of the new UI with the bank's existing systems and databases.",
-              "Took on the role of the frontend leader, overseeing the work of other frontend developers to ensure high-quality code and adherence to project timelines."
+              "Took on the role of frontend lead developer, overseeing the work of other frontend developers to ensure high-quality code and adherence to project timelines."
             ]
           }
         ],
@@ -1202,23 +1257,23 @@
       },
       {
         "type": "cert",
-        "date": "01/2020 - 04/2022",
+        "date": "03/2020 - 05/2020",
         "title": "WEB DEVELOPMENT COURSE | 104 HOURS HANDS-ON TRAINING",
         "org": "Ellak Code+Create",
         "summary": "A 104-hour hands-on web development workshop organised by GFOSS: 72 hours of instruction in English plus 32 optional hours of free experimenting.",
         "sections": [],
-        "start": "2020-01"
+        "start": "2020-03"
       },
       {
         "type": "education",
         "date": "10/2015 - 04/2021",
-        "title": "Integrated MSc in Electrical and Electronic Engineering",
+        "title": "Integrated MSc in Electrical and Electronics Engineering",
         "org": "University of West Attica",
         "link": {
           "label": "View the thesis",
           "url": "https://polynoe.lib.uniwa.gr/xmlui/handle/11400/740"
         },
-        "summary": "Five-year integrated MSc in Electrical and Electronic Engineering, concluded with a diploma thesis on building a web application for online project management.",
+        "summary": "Five-year integrated MSc in Electrical and Electronics Engineering, concluded with a diploma thesis on building a web application for online project management.",
         "sections": [],
         "start": "2015-10"
       },
@@ -2286,7 +2341,7 @@
           "headline": "Frontend lead developer on refactoring a bank's internal system from ASPX forms into Angular with a BFF.",
           "context": "A bank's internal system ran on outdated ASPX forms. It was refactored into an Angular UI with the Material component library, with a BFF layer introduced between the frontend and the systems behind it, following the architect's direction.",
           "goal": "Turn stakeholder requirements into a modern responsive interface that integrates with the systems already in place.",
-          "role": "Frontend leader, as Angular Developer / Team Leader at Cognity.",
+          "role": "Frontend lead developer, as Angular Developer / Team Leader at Cognity.",
           "approach": [
             "Refactored the system into Angular with the Material component library.",
             "Worked with stakeholders to turn their requirements into a responsive interface.",
