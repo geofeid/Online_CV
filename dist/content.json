@@ -1892,6 +1892,7 @@
         "tech": [
           "Angular",
           "TypeScript",
+          "SignalStore",
           ".NET",
           "C#",
           "SQL",
@@ -1987,6 +1988,7 @@
         "description": "Refactored two brands of a fuel-station points programme from ASPX forms into an Angular UI backed by a BFF, serving both the customers collecting points and the operators managing them.",
         "tech": [
           "Angular",
+          "Nx",
           "NgRx",
           "PrimeNG",
           "BFF",
@@ -2040,6 +2042,7 @@
         "description": "Upgraded the other two brands of the same points programme with a new interface, proper state management and a responsive layout, without rebuilding the system underneath.",
         "tech": [
           "Angular",
+          "Nx",
           "NgRx",
           "TypeScript",
           "Jenkins"
@@ -2091,12 +2094,14 @@
         "description": "Built one templated Angular frontend that serves multiple storefronts from a single codebase, each keeping its own branding and workflows.",
         "tech": [
           "Angular",
+          "Nx",
+          "SSR",
           "TypeScript",
           "REST APIs",
           "SCSS"
         ],
         "highlights": [
-          "Built a reusable, templated frontend for eCommerce platforms using custom Angular components.",
+          "Built a reusable, templated eCommerce frontend from scratch in Nx, with server-side rendering (SSR) and custom Angular components.",
           "Designed the templating so multiple storefronts could be served from the same codebase while keeping brand consistency per platform.",
           "Integrated REST APIs to support dynamic data, user interactions, and platform-specific workflows.",
           "Implemented fully responsive layouts for desktop, tablet, and mobile.",
@@ -2111,7 +2116,7 @@
           "goal": "Serve several storefronts from one codebase, each with its own branding and its own workflows.",
           "role": "Angular Developer / DevOps Engineer at Singular Logic.",
           "approach": [
-            "Built a reusable, templated frontend for eCommerce platforms using custom Angular components.",
+            "Built a reusable, templated eCommerce frontend from scratch in Nx, with server-side rendering (SSR) and custom Angular components.",
             "Designed the templating so multiple storefronts could be served from the same codebase while keeping brand consistency per platform.",
             "Integrated REST APIs to support dynamic data, user interactions, and platform-specific workflows.",
             "Implemented fully responsive layouts for desktop, tablet, and mobile.",
@@ -2131,6 +2136,21 @@
             "REST integrations differ per platform, so the data layer had to stay flexible without leaking platform-specific assumptions into shared components."
           ]
         }
+      },
+      {
+        "name": "ERP design system and theme",
+        "type": "corporate",
+        "year": "2023 - 2025",
+        "org": "Singular Logic S.A",
+        "description": "Developed the design system and theme of an ERP product's Angular frontend.",
+        "tech": [
+          "Angular",
+          "TypeScript"
+        ],
+        "highlights": [],
+        "image": null,
+        "github": null,
+        "live": null
       },
       {
         "name": "Ticketing system",
